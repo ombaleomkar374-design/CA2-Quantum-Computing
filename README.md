@@ -6,6 +6,7 @@
 
 - **Name:** Omkar Dnyaneshwar Ombale
 - **PRN:** 2503033111905043
+- **year/semester:**2nd year / 3rd semester
 - **Branch:** Computer Science And Engineering
 - **College:** Dr. Babasaheb Ambedkar Technological University, Lonere
 - **Academic Year:** 2026–2027
