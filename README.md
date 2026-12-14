@@ -1,6 +1,5 @@
 CA2 – Quantum Computing
 
-Experiment 1: Single-Qubit Computing
 
 Student Information
 
@@ -10,55 +9,130 @@ Student Information
 - College: Dr. Babasaheb Ambedkar Technological University, Lonere
 - Academic Year: 2026–2027
 
-Aim
+Experiments Included
 
-To prepare and analyse single-qubit quantum states using quantum gates, statevectors, Bloch spheres and measurements in Z and X bases.
+Experiment 1 – Single-Qubit Computing
 
-Software and Libraries Used
+Aim: To prepare and analyse single-qubit quantum states using quantum gates, statevectors, Bloch spheres and measurements.
 
-- Python
-- Jupyter Notebook
-- Qiskit
-- Qiskit Aer
-- NumPy
-- Matplotlib
-- Pandas
+Topics Covered:
 
-Experiments Performed
+Installation of required Python libraries.
 
-1. Installation of required libraries.
-2. Creation of single-qubit quantum circuits.
-3. Preparation of four quantum states:
-   - |0⟩ – No gate
-   - |1⟩ – X gate
-   - |+⟩ – Hadamard gate
-   - |−⟩ – Hadamard followed by Z gate
-4. Statevector calculation.
-5. Predicted probability calculation.
-6. Bloch sphere visualisation.
-7. Z-basis measurement.
-8. X-basis measurement.
-9. Measurement histograms.
-10. Comparison of predicted and observed probabilities.
-11. Relative phase analysis.
+Creation of single-qubit quantum circuits.
 
-Files Included
+Preparation of four quantum states:
 
-File| Description
-"Experiment_1_Single_Qubit_CA2_Complete.ipynb"| Complete Jupyter Notebook for Experiment 1
-"README.md"| Project information and experiment description
+|0⟩ – Initial state
 
-How to Run
+|1⟩ – X gate
 
-1. Download the Jupyter Notebook.
-2. Open it using Jupyter Notebook or VS Code.
-3. Install the required Python libraries.
-4. Select the Python kernel.
-5. Run all cells from top to bottom.
-6. Observe the circuit diagrams, Bloch spheres, measurement graphs and comparison table.
+|+⟩ – Hadamard gate
+
+|−⟩ – Hadamard followed by Z gate
+
+Statevector calculations.
+
+Predicted probability calculations.
+
+Bloch sphere visualisation.
+
+Z-basis measurements.
+
+X-basis measurements.
+
+Measurement histograms.
+
+Comparison of predicted and observed probabilities.
+
+Relative phase analysis.
+
+Experiment 2 – Multi-Qubit Computing
+
+Aim: To prepare and analyse multi-qubit quantum states and study their measurement correlations.
+
+Topics Covered:
+
+Creation of two-qubit quantum circuits.
+
+Preparation of product states.
+
+Creation of Bell states using Hadamard and CNOT gates.
+
+Preparation of incoherent mixture states.
+
+Statevector calculations.
+
+ZZ-basis measurements.
+
+XX-basis measurements.
+
+Joint and marginal probability calculations.
+
+Measurement histograms.
+
+Comparison of predicted and observed results.
+
+Analysis of Bell-state correlations and factorisation.
+
+Software and Technologies Used
+
+Python
+
+Jupyter Notebook
+
+Visual Studio Code
+
+Qiskit
+
+Qiskit Aer
+
+NumPy
+
+Matplotlib
+
+Pandas
+
+Repository Structure
+
+File Name
+
+Description
+
+Experiment_1_Single_Qubit_CA2_Complete.ipynb
+
+Single-Qubit Computing experiment
+
+Experiment_2_Multi_Qubit_CA2.ipynb
+
+Multi-Qubit Computing experiment
+
+README.md
+
+Project documentation
+
+How to Run the Experiments
+
+Download or clone this GitHub repository.
+
+Open the project in Visual Studio Code.
+
+Open the required Jupyter Notebook.
+
+Install the required Python libraries.
+
+Select the Python kernel.
+
+Run all cells from top to bottom.
+
+Observe the circuit diagrams, statevectors, Bloch spheres, histograms and measurement results.
 
 Conclusion
 
-This experiment demonstrates the preparation and measurement of single-qubit quantum states. It also explains how quantum gates affect quantum states and how relative phase can be observed through measurements in different bases.
+Through these two experiments, we study the basic concepts of quantum computing using single-qubit and multi-qubit systems.
 
----
+Experiment 1 demonstrates single-qubit state preparation, quantum gates, Bloch spheres and measurements.
+
+Experiment 2 demonstrates multi-qubit state preparation, entanglement, Bell states and measurement correlations.
+
+These experiments help us understand how quantum circuits work and how quantum information is represented and measured.
